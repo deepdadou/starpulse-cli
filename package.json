@@ -1,0 +1,38 @@
+{
+  "name": "starpulse",
+  "version": "1.0.0",
+  "description": "Track GitHub repo star growth with notifications, analytics, and reports. Zero dependencies.",
+  "main": "src/index.js",
+  "bin": {
+    "starpulse": "bin/starpulse.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "start": "node bin/starpulse.js"
+  },
+  "keywords": [
+    "github",
+    "stars",
+    "tracker",
+    "analytics",
+    "monitor",
+    "notifications",
+    "growth",
+    "open-source"
+  ],
+  "author": "Mike Wang <mazhu>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepdadou/starpulse.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ]
+}
